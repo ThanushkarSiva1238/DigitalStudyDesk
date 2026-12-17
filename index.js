@@ -71,8 +71,7 @@ const CATS = [
     ['DeepL', 'https://www.deepl.com/en/translator', '🎗️'],
     ['Sinhala Unicode', 'https://sinhalaunicode.gishan.net/write', '🔡'], 
     ['Easy Tamil Typing', 'https://www.easytamiltyping.com/', '⌨️'],
-    ['Unicode ⇄ Tamil', 'https://ucsc.cmb.ac.lk/ltrl/services/feconverter/', '🔄'],
-    ['TrackerDisk', 'https://trackerdisk.com/calculators/conversions/numbers-to-sinhala-words', '🔢'] ] 
+    ['Unicode ⇄ Tamil', 'https://ucsc.cmb.ac.lk/ltrl/services/feconverter/', '🔄'] ] 
   }
 ];
 
